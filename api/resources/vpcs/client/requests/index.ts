@@ -1,0 +1,10 @@
+export type { VpcsCreatePeeringsRequest } from "./VpcsCreatePeeringsRequest.js";
+export type { VpcsCreateRequest } from "./VpcsCreateRequest.js";
+export type { VpcsDeleteRequest } from "./VpcsDeleteRequest.js";
+export type { VpcsGetRequest } from "./VpcsGetRequest.js";
+export type { VpcsListMembersRequest } from "./VpcsListMembersRequest.js";
+export type { VpcsListPeeringsRequest } from "./VpcsListPeeringsRequest.js";
+export type { VpcsListRequest } from "./VpcsListRequest.js";
+export type { VpcsPatchPeeringsRequest } from "./VpcsPatchPeeringsRequest.js";
+export type { VpcsPatchRequest } from "./VpcsPatchRequest.js";
+export type { VpcsUpdateRequest } from "./VpcsUpdateRequest.js";
