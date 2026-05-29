@@ -1,0 +1,16 @@
+export type { DropletsDestroyByTagRequest } from "./DropletsDestroyByTagRequest.js";
+export type { DropletsDestroyRequest } from "./DropletsDestroyRequest.js";
+export type { DropletsDestroyRetryWithAssociatedResourcesRequest } from "./DropletsDestroyRetryWithAssociatedResourcesRequest.js";
+export type { DropletsDestroyWithAssociatedResourcesDangerousRequest } from "./DropletsDestroyWithAssociatedResourcesDangerousRequest.js";
+export type { DropletsGetBackupPolicyRequest } from "./DropletsGetBackupPolicyRequest.js";
+export type { DropletsGetDestroyAssociatedResourcesStatusRequest } from "./DropletsGetDestroyAssociatedResourcesStatusRequest.js";
+export type { DropletsGetRequest } from "./DropletsGetRequest.js";
+export type { DropletsListAssociatedResourcesRequest } from "./DropletsListAssociatedResourcesRequest.js";
+export type { DropletsListBackupPoliciesRequest } from "./DropletsListBackupPoliciesRequest.js";
+export type { DropletsListBackupsRequest } from "./DropletsListBackupsRequest.js";
+export type { DropletsListFirewallsRequest } from "./DropletsListFirewallsRequest.js";
+export type { DropletsListKernelsRequest } from "./DropletsListKernelsRequest.js";
+export type { DropletsListNeighborsRequest } from "./DropletsListNeighborsRequest.js";
+export type { DropletsListRequest } from "./DropletsListRequest.js";
+export type { DropletsListSnapshotsRequest } from "./DropletsListSnapshotsRequest.js";
+export type { SelectiveDestroyAssociatedResource } from "./SelectiveDestroyAssociatedResource.js";
