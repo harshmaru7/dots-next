@@ -1,0 +1,10 @@
+export type { FirewallsAddRulesRequest } from "./FirewallsAddRulesRequest.js";
+export type { FirewallsAddTagsRequest } from "./FirewallsAddTagsRequest.js";
+export type { FirewallsAssignDropletsRequest } from "./FirewallsAssignDropletsRequest.js";
+export type { FirewallsDeleteDropletsRequest } from "./FirewallsDeleteDropletsRequest.js";
+export type { FirewallsDeleteRequest } from "./FirewallsDeleteRequest.js";
+export type { FirewallsDeleteRulesRequest } from "./FirewallsDeleteRulesRequest.js";
+export type { FirewallsDeleteTagsRequest } from "./FirewallsDeleteTagsRequest.js";
+export type { FirewallsGetRequest } from "./FirewallsGetRequest.js";
+export type { FirewallsListRequest } from "./FirewallsListRequest.js";
+export type { FirewallsUpdateRequest } from "./FirewallsUpdateRequest.js";
