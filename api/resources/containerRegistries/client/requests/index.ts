@@ -1,0 +1,15 @@
+export { MultiregistryCreate } from "./MultiregistryCreate.js";
+export type { RegistriesDeleteRepositoryManifestRequest } from "./RegistriesDeleteRepositoryManifestRequest.js";
+export type { RegistriesDeleteRepositoryRequest } from "./RegistriesDeleteRepositoryRequest.js";
+export type { RegistriesDeleteRepositoryTagRequest } from "./RegistriesDeleteRepositoryTagRequest.js";
+export type { RegistriesDeleteRequest } from "./RegistriesDeleteRequest.js";
+export type { RegistriesGetDockerCredentialsRequest } from "./RegistriesGetDockerCredentialsRequest.js";
+export type { RegistriesGetGarbageCollectionRequest } from "./RegistriesGetGarbageCollectionRequest.js";
+export type { RegistriesGetRequest } from "./RegistriesGetRequest.js";
+export type { RegistriesListGarbageCollectionsRequest } from "./RegistriesListGarbageCollectionsRequest.js";
+export type { RegistriesListRepositoriesV2Request } from "./RegistriesListRepositoriesV2Request.js";
+export type { RegistriesListRepositoryManifestsRequest } from "./RegistriesListRepositoryManifestsRequest.js";
+export type { RegistriesListRepositoryTagsRequest } from "./RegistriesListRepositoryTagsRequest.js";
+export type { RegistriesRunGarbageCollectionRequest } from "./RegistriesRunGarbageCollectionRequest.js";
+export type { RegistriesUpdateGarbageCollectionRequest } from "./RegistriesUpdateGarbageCollectionRequest.js";
+export { RegistriesUpdateSubscriptionRequest } from "./RegistriesUpdateSubscriptionRequest.js";

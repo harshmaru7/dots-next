@@ -1,0 +1,11 @@
+export type { DedicatedInferenceCreateRequest } from "./DedicatedInferenceCreateRequest.js";
+export type { DedicatedInferencesDeleteRequest } from "./DedicatedInferencesDeleteRequest.js";
+export type { DedicatedInferencesDeleteTokensRequest } from "./DedicatedInferencesDeleteTokensRequest.js";
+export type { DedicatedInferencesGetAcceleratorRequest } from "./DedicatedInferencesGetAcceleratorRequest.js";
+export type { DedicatedInferencesGetCaRequest } from "./DedicatedInferencesGetCaRequest.js";
+export type { DedicatedInferencesGetRequest } from "./DedicatedInferencesGetRequest.js";
+export type { DedicatedInferencesListAcceleratorsRequest } from "./DedicatedInferencesListAcceleratorsRequest.js";
+export type { DedicatedInferencesListRequest } from "./DedicatedInferencesListRequest.js";
+export type { DedicatedInferencesListTokensRequest } from "./DedicatedInferencesListTokensRequest.js";
+export type { DedicatedInferenceTokenCreateRequest } from "./DedicatedInferenceTokenCreateRequest.js";
+export type { DedicatedInferenceUpdateRequest } from "./DedicatedInferenceUpdateRequest.js";
